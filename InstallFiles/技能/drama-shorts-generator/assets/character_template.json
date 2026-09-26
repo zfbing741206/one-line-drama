@@ -1,0 +1,14 @@
+[
+  {
+    "name": "主角名",
+    "prompt": "English makeup prompt 15-20 words covering age+gender, facial features, hair style/color, clothing style+color (e.g. 'handsome 26-year-old man, sharp confident eyes, short styled black hair, sharp business suit, determined smile')"
+  },
+  {
+    "name": "反派名",
+    "prompt": "English makeup prompt, distinct appearance from protagonist"
+  },
+  {
+    "name": "女主名",
+    "prompt": "English makeup prompt, elegant or youthful appearance"
+  }
+]

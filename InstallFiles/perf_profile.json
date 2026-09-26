@@ -1,0 +1,22 @@
+{
+  "perf": {
+    "ram_gb": 47.9,
+    "vram_gb": 16.0,
+    "gpu_name": "NVIDIA GeForce RTX 4060 Ti",
+    "cpu_cores": 16,
+    "disk_free_gb": 48.4,
+    "disk_write_mbps": 3579.0,
+    "disk_read_mbps": 3187.0,
+    "disk_ssd": true,
+    "detected_at": "2026-09-26 11:50:40"
+  },
+  "recommend": {
+    "megapixels": "0.6",
+    "steps": "28",
+    "duration": "300",
+    "upscale": "2倍放大",
+    "level": "高",
+    "score": 62
+  },
+  "saved_at": "2026-09-26 11:50:40"
+}

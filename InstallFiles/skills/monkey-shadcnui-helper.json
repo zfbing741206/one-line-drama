@@ -1,0 +1,6 @@
+{
+  "name": "monkey-shadcnui-helper",
+  "kind": "prompt",
+  "desc": "shadcn/ui 组件库的安装、配置、组件实现、主题定制与排障指南。在 React/Next.js/Vite/Remix 等项目中需要：(1) 初始化或升级 shadcn/ui，(2) 查阅组件 API 与示例，(3) 定制 themes/tokens/暗色模式，(4) 解决 Radix/Tailwind 集成问题，",
+  "prompt": "你现在使用技能「shadcnui-helper」。请严格按以下方法论执行当前请求：\n\n# shadcn/ui Helper\n\n## 什么时候用\n- 要在 React/Next.js/Vite/Remix/Astro 框架中接入或升级 shadcn/ui\n- 需要通过 CLI 安装组件、查看 props/依赖、调试交互或主题\n- Tailwind、Radix、暗黑模式等集成出现冲突，或需要排查 SSR/CSR、Hydration、TS 配置问题\n\n## 必须先看文档\n1. 访问唯一入口 `https://ui.shadcn.com/llms.txt`（官方索引）。\n2. 在索引里搜索所需主题或组件，复制对应 Markdown URL。\n3. 用 `webfetch <URL>` 拉取内容，完整阅读依赖、props、slot、可访问性提示，再开始实现。\n4. 如果实现中遇到新问题，重新回到索引查找相关条目，切勿凭记忆编写。\n\n## 示例流程\n\n### 示例 1：安装 Button 组件\n1. 打开 `llms.txt`，找到 Button 条目并获取 URL。\n2. `webfetch` 阅读 Button 文档，确认依赖（如 `lucide-react`）与 variant/size props。\n3. 运行 `npx shadcn-ui@latest add button`，检查 `components/` 和 `lib/` 新文件。\n4. 在页面中引用新组件，按文档测试 hover/focus/disabled 状态。\n\n### 示例 2：开启暗色主题\n1. 在 `llms.txt` 搜索 Dark mode/Theming 两个条目，分别 `webfetch` 阅读。\n2. 按文档更新 `components.json`（如 `style: \"default\"`）、`tailwind.config.ts`、`globals.css` 中的 CSS 变量。\n3. 为根节点添加 `class=\"dark\"` 的切换逻辑，验证浅色/深色模式与 token 映射。\n4. 若有自定义 tokens，再回到索引寻找 Theming 文档的延伸章节确认写法。\n\n执行时：先说明将采取的步骤，再逐步完成；涉及选择时先询问用户；完成后给出可核验的结果说明。"
+}

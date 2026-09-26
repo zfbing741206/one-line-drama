@@ -1,0 +1,20 @@
+2026-09-26 14:32:41 [cert] 已生成自签名证书 D:\短剧项目\InstallFiles\certs\server.pem（HTTPS 控制面可用；如走 https 池地址需信任该证书）
+2026-09-26 14:32:41 节点 6 个 | LB=ip_diverse | max_fails=2 | 冷却=30s | 出口模式=auto | 公开源=启用
+2026-09-26 14:32:41 [node0] 绑定直连线路（无可用公开出口或 direct 模式）
+2026-09-26 14:32:41 [node1] 绑定直连线路（无可用公开出口或 direct 模式）
+2026-09-26 14:32:41 [node2] 绑定直连线路（无可用公开出口或 direct 模式）
+2026-09-26 14:32:41 [node3] 绑定直连线路（无可用公开出口或 direct 模式）
+2026-09-26 14:32:41 [node4] 绑定直连线路（无可用公开出口或 direct 模式）
+2026-09-26 14:32:41 [node5] 绑定直连线路（无可用公开出口或 direct 模式）
+2026-09-26 14:32:41 [node0] 监听 127.0.0.1:53991（direct）
+2026-09-26 14:32:41 [node1] 监听 127.0.0.1:53992（direct）
+2026-09-26 14:32:41 [node2] 监听 127.0.0.1:53993（direct）
+2026-09-26 14:32:41 [node3] 监听 127.0.0.1:53994（direct）
+2026-09-26 14:32:41 [node4] 监听 127.0.0.1:53995（direct）
+2026-09-26 14:32:41 [node5] 监听 127.0.0.1:53996（direct）
+2026-09-26 14:32:41 [entry] 统一入口监听 127.0.0.1:8888（LB ip_diverse + 连接失败自动转移）
+2026-09-26 14:32:41 [api] jhao104 兼容薄 API：http://127.0.0.1:5010 （/get/ /delete/ /count/ /nodes /lb /health）
+2026-09-26 14:32:41 [api] HTTPS 控制面：https://127.0.0.1:8443 （自签名 server.pem）
+2026-09-26 14:32:43 [fetch] https://raw.githubusercontent.com/monosans/proxy-l → 新增候选 658（候选共 658，已验证 0）
+2026-09-26 14:32:43 [fetch] https://raw.githubusercontent.com/monosans/proxy-l → 新增候选 0（候选共 658，已验证 0）
+2026-09-26 14:32:44 [fetch] https://raw.githubusercontent.com/rl9w2c1/proxy-list/main/pr 失败(HTTPError)，跳过（源不可达不影响任务，节点自动走直连）
